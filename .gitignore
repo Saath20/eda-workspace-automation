@@ -1,0 +1,10 @@
+# Ignore generated logs
+logs/
+
+# Ignore generated reports
+reports/
+
+# Ignore temporary files
+*.tmp
+*.swp
+*~
